@@ -24,9 +24,10 @@
 
 ### 👨‍💻 About Me
 
-- 🔭 Currently a **Software Engineer I** at **Microchip Technology (Thailand)**, building manufacturing support applications for semiconductor production.
+- 🔭 Currently a **Software Engineer I** at **Microchip Technology (Thailand)**, building software that supports semiconductor manufacturing systems.
 - 🌱 Focused on **C# (ASP.NET Core)** and **Java/Kotlin (Spring Boot)** for backend systems, with **TypeScript**, **Vue.js / Nuxt.js** and **Alpine.js** on the frontend.
 - 🗄️ Hands-on with enterprise databases: **Oracle PL/SQL**, **Microsoft SQL Server (T-SQL)**, and **PostgreSQL**.
+- 🏗️ Comfortable applying Clean Architecture, Domain-Driven Design, and CQRS to keep business rules testable and services maintainable.
 - 🎓 B.Sc. in Computer Science (2nd Class Honors), Phetchaburi Rajabhat University (2022 – 2026).
 - 🏆 Former competitive programmer, with experience in the ICPC and regional programming contests.
 - 🛡️ Certified in **DevSecOps Transformation & Technologies** by Skooldio.
@@ -70,32 +71,23 @@
 ### 💼 Work Experience
 
 - **Software Engineer I**, Microchip Technology (Thailand) Co., Ltd. *(Jul 2026 – Present)*
-  - Design, develop, and maintain manufacturing support applications for semiconductor production, including digital check sheets, inspection workflows, X-ray lot tracking, and lot-data APIs.
-  - Apply Clean Architecture, Domain-Driven Design, and CQRS to keep business rules testable and integrations with other plant services maintainable.
+  - **Software support for semiconductor manufacturing systems** — design, develop, and maintain internal web applications and REST APIs that production and engineering teams use to record, track, and report manufacturing data.
+  - Work across the full vertical slice: database schema and queries, backend services and APIs, and the frontend workflows on top of them.
+  - Apply Clean Architecture, Domain-Driven Design, and CQRS so business rules stay testable and integrations with other internal services stay maintainable.
+  - Turn manual or paper-based processes into digital workflows, including approval flows, dashboards, and Excel/CSV exports.
 
 - **Full Stack Developer (Internship)**, CNXDEVSOFT Co., Ltd. *(Dec 2025 – Mar 2026)*
-  - Completed 76 working days of remote, client-focused development using Agile practices, Git/GitLab, and Microsoft Teams.
-  - Extended an existing order-management system with new frontend features, built a website health-check monitor with Teams alerts, and fixed bugs across the stack.
+  - Full-stack development using Agile practices, Git/GitLab, and Microsoft Teams.
 
 ---
 
-### 🚀 Featured Work
+### 🏭 What I Work On
 
-<!-- Most of this work is proprietary. The descriptions below cover the approach and tech only, with no internal names, data, or screenshots. -->
+**Software Support : Semiconductor Manufacturing System**
 
-**Manufacturing Support Systems at Microchip** *(private, internal)*
-- **Digital Laser Groove check sheet**: Migrated a paper process form to an online workflow. It fetches lot metadata from an internal lots service and auto-populates process parameters based on business rules. `C#` `ASP.NET Core` `Clean Architecture` `DDD` `CQRS`
-- **QC marking inspection workspace**: Multi-step inspection flow that routes each lot through its required digital log sheets. `C#` `TypeScript` `SQL Server`
-- **X-Ray management system**: Dashboards for WIP lot tracking, approvals, and defect ranking, with Excel export and barcode-scanner support. `C#` `Vue.js` `SQL Server`
-- **Lots service API**: Paginated REST endpoints for querying WIP lots across plant data sources, documented with Swagger/Scalar. `C#` `Kotlin` `Oracle` `SQL Server`
+I build the software layer that supports day-to-day semiconductor manufacturing — the internal applications, APIs, and reports that production and engineering teams rely on. In practice that means understanding a process on the factory floor, modelling its rules in code, connecting it to internal data sources, and making the results traceable and easy to query.
 
-**Client Projects at CNXDEVSOFT** *(private, client work)*
-- **Order management system**: Added image input and preview, printing, and order and task filters to an existing ASP.NET Core application. `C#` `ASP.NET Core` `Alpine.js` `T-SQL`
-- **Website health-check monitor**: Monitors client websites, checks status codes and SSL validity, and sends alerts to Microsoft Teams through workflows. `Vue.js` `Teams Workflows`
-- **Backend Web API**: CMS-backed REST API with CRUD endpoints, dashboard queries, and CSV/Excel export, documented with Swagger. `C#` `ASP.NET Core` `Orchard Core` `SQL Server`
-
-**Computer Science Senior Project** *(Phetchaburi Rajabhat University, 2025)*
-- Full-stack web application covering requirements analysis, system design, and development.
+The domain is broad and each system is proprietary, so I keep the specifics private. The shape of the work, however, is consistent: understand the process, model the rules, build the workflow, and keep it maintainable.
 
 ---
 
@@ -103,7 +95,6 @@
 
 - 🎓 **B.Sc. in Computer Science (2nd Class Honors)**, Phetchaburi Rajabhat University (2022 – 2026)
   - Major GPA: 3.57 | GPAX: 3.41
-  - Key coursework (Grade A): Object-Oriented Programming (Basic & Advanced), System Analysis & Design, Database Management Systems, Mobile Application Development, Intelligent Systems
 - 📜 **DevSecOps Transformation & Technologies**, Skooldio (Feb 2025)
 
 ---
